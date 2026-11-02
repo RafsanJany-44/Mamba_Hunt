@@ -1,0 +1,43 @@
+PURE -> PURE: 12 recordings | /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/PURE/DataFileLists/PURE_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse_0.8_1.0.csv
+PURE -> UBFC: 42 recordings | /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/UBFC/DataFileLists/UBFC_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse_0.0_1.0.csv
+PURE -> BH: 105 recordings | /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/BH/DataFileLists/BH_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse_0.0_1.0.csv
+PURE -> UBFC_PHYS: 60 recordings | /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/UBFC_PHYS/DataFileLists/UBFC_PHYS_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse_0.0_1.0.csv
+PURE -> COHFACE: 160 recordings | /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/COHFACE/DataFileLists/COHFACE_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse_0.0_1.0.csv
+PURE -> TOKYOTECH: 9 recordings | /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/TOKYOTECH/DataFileLists/TOKYOTECH_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse_0.0_1.0.csv
+UBFC -> PURE: 59 recordings | /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/PURE/DataFileLists/PURE_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse_0.0_1.0.csv
+UBFC -> UBFC: 9 recordings | /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/UBFC/DataFileLists/UBFC_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse_0.8_1.0.csv
+UBFC -> BH: 105 recordings | /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/BH/DataFileLists/BH_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse_0.0_1.0.csv
+UBFC -> UBFC_PHYS: 60 recordings | /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/UBFC_PHYS/DataFileLists/UBFC_PHYS_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse_0.0_1.0.csv
+UBFC -> COHFACE: 160 recordings | /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/COHFACE/DataFileLists/COHFACE_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse_0.0_1.0.csv
+UBFC -> TOKYOTECH: 9 recordings | /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/TOKYOTECH/DataFileLists/TOKYOTECH_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse_0.0_1.0.csv
+official_mamba {'name': 'official_mamba', 'display_name': 'Official RhythmMamba Evaluation', 'mode': 'official', 'aggregation': 'recording', 'window_seconds': None, 'stride_seconds': None, 'nfft': 3333, 'bandpass_low_hz': 0.75, 'bandpass_high_hz': 2.5, 'bandpass_order': 1, 'prediction_bpm_min': 45.0, 'prediction_bpm_max': 150.0, 'gt_bpm_min': 45.0, 'gt_bpm_max': 150.0}
+old {'name': 'old', 'display_name': 'Old Protocol', 'mode': 'window_fft', 'aggregation': 'window_to_recording', 'window_seconds': 8.0, 'stride_seconds': 1.0, 'nfft': 1800, 'bandpass_low_hz': 0.67, 'bandpass_high_hz': 3.0, 'bandpass_order': 3, 'prediction_bpm_min': 40.0, 'prediction_bpm_max': 180.0, 'gt_bpm_min': 40.0, 'gt_bpm_max': 150.0}
+prism {'name': 'prism', 'display_name': 'PRISM Evaluation Protocol', 'mode': 'window_fft', 'aggregation': 'window_to_recording', 'window_seconds': 10.0, 'stride_seconds': 10.0, 'nfft': 16384, 'bandpass_low_hz': 0.75, 'bandpass_high_hz': 2.5, 'bandpass_order': 2, 'prediction_bpm_min': 45.0, 'prediction_bpm_max': 150.0, 'gt_bpm_min': 45.0, 'gt_bpm_max': 150.0}
+PREFLIGHT PASSED: 20 checkpoints; 6 clean datasets; 360 planned evaluations
+PURE: GPU 0; PID 8587; LOG /media/data/rPPG/Code/GitHub/Mamba_Hunt/logs/conditional_l0_reevaluation/PURE_20261031_020823.log
+UBFC: GPU 1; PID 8588; LOG /media/data/rPPG/Code/GitHub/Mamba_Hunt/logs/conditional_l0_reevaluation/UBFC_20261031_020823.log
+ALL PROTOCOLS PASSED: 360/360
+==============================================================================
+MAE ANALYSIS GENERATED
+==============================================================================
+Version     : 12
+Checkpoints : 20
+Datasets    : 6
+Runs        : 2
+Setups      : 480
+CSV output  : /media/data/rPPG/Code/GitHub/Project_rPPG_Result/Result_Lab_Mamba_Results/results/mae_analysis/MAE_ALL_SETUPS_v12.csv
+HTML output : /media/data/rPPG/Code/GitHub/Project_rPPG_Result/Result_Lab_Mamba_Results/results/mae_analysis/MAE_ANALYSIS_v12.html
+==============================================================================
+==============================================================================
+HARMONIC-ERROR ANALYSIS
+==============================================================================
+Script      : 2026-09-10-added-one-third-subharmonic
+Version     : 12
+Checkpoints : 20
+Datasets    : 6
+Runs        : 1
+Setups      : 360
+CSV output  : /media/data/rPPG/Code/GitHub/Project_rPPG_Result/Result_Lab_Mamba_Results/results/error_analysis/HARMONIC_ERROR_COUNTS_ALL_SETUPS_v12.csv
+HTML report : /media/data/rPPG/Code/GitHub/Project_rPPG_Result/Result_Lab_Mamba_Results/results/error_analysis/HARMONIC_ERROR_ANALYSIS_v12.html
+==============================================================================
+DONE: 360 evaluations verified; original presentation scripts executed unchanged.

@@ -1,0 +1,42 @@
+======================================================================
+PURE CONDITIONAL FACE-BOX FULL VALIDATION
+======================================================================
+Recordings: 59
+Clips     : 750
+Cache     : /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/PURE/PURE_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse
+PURE full validation: PASSED
+======================================================================
+UBFC CONDITIONAL FACE-BOX FULL VALIDATION
+======================================================================
+Recordings: 42
+Clips     : 483
+Cache     : /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/UBFC/UBFC_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse
+UBFC full validation: PASSED
+======================================================================
+BH CONDITIONAL FACE-BOX FULL VALIDATION
+======================================================================
+Recordings: 105
+Clips     : 1149
+Cache     : /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/BH/BH_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse
+BH full validation: PASSED
+======================================================================
+UBFC_PHYS CONDITIONAL FACE-BOX FULL VALIDATION
+======================================================================
+Recordings: 60
+Clips     : 1980
+Cache     : /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/UBFC_PHYS/UBFC_PHYS_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse
+UBFC_PHYS full validation: PASSED
+======================================================================
+COHFACE CONDITIONAL FACE-BOX FULL VALIDATION
+======================================================================
+Recordings: 160
+Clips     : 1775
+Cache     : /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/COHFACE/COHFACE_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse
+COHFACE full validation: PASSED
+======================================================================
+TOKYOTECH CONDITIONAL FACE-BOX FULL VALIDATION
+======================================================================
+Recordings: 9
+Clips     : 297
+Cache     : /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/TOKYOTECH/TOKYOTECH_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse
+TOKYOTECH full validation: PASSED

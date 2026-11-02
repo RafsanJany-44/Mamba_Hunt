@@ -8,11 +8,11 @@ from pathlib import Path
 import numpy as np
 
 try:
-    from ..common import Recording, temporal_resample
+    from ..common import FaceBoxStats, Recording, temporal_resample
     from ..settings import TARGET_FPS
     from .shared import load_small_video, subject_split, video_probe
 except ImportError:
-    from common import Recording, temporal_resample
+    from common import FaceBoxStats, Recording, temporal_resample
     from settings import TARGET_FPS
     from datasets.shared import load_small_video, subject_split, video_probe
 
@@ -54,12 +54,17 @@ class UbfcPhysAdapter:
     split = staticmethod(subject_split)
 
     @staticmethod
-    def read_aligned(recording: Recording) -> tuple[np.ndarray, np.ndarray]:
-        frames, fps = load_small_video(recording.frame_source)
+    def read_aligned(
+        recording: Recording,
+    ) -> tuple[np.ndarray, np.ndarray, FaceBoxStats]:
+        frames, fps, face_box_stats = load_small_video(recording.frame_source)
         label = np.loadtxt(recording.label_source, delimiter=",", dtype=np.float64)
         frame_times = np.arange(frames.shape[0], dtype=np.float64) / fps
         label_times = np.arange(label.size, dtype=np.float64) / 64.0
-        return temporal_resample(frames, frame_times, label, label_times, TARGET_FPS)
+        aligned_frames, aligned_label = temporal_resample(
+            frames, frame_times, label, label_times, TARGET_FPS
+        )
+        return aligned_frames, aligned_label, face_box_stats
 
     def probe(self, recording: Recording) -> dict[str, object]:
         result = video_probe(recording.frame_source)

@@ -1,0 +1,23 @@
+========================================================================================
+UBFC CONDITIONAL FACE-BOX A4 — ALL FOUR VARIANTS PER CLIP
+========================================================================================
+Source cache       : /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/UBFC
+Training manifest  : /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox/UBFC/DataFileLists/UBFC_SizeW128_SizeH128_ClipLength160_DataTypeStandardized_DataAugNone_LabelTypeStandardized_Crop_faceTrue_Large_boxTrue_Large_size1.5_Dyamic_DetFalse_det_len30_Median_face_boxFalse_0.0_0.8.csv
+Output directory   : /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Offline_Augmentation_A4_ConditionalFaceBox/UBFC/OfflineAllFour
+Seed               : 20260906
+Recordings         : 33
+Original clips     : 378
+Expected variants  : 1512
+UBFC conditional A4 recordings:   0%|          | 0/33 [00:00<?, ?it/s]UBFC conditional A4 recordings:   3%|▎         | 1/33 [01:27<46:28, 87.14s/it]UBFC conditional A4 recordings:   6%|▌         | 2/33 [02:42<41:34, 80.46s/it]UBFC conditional A4 recordings:   9%|▉         | 3/33 [04:17<43:30, 87.00s/it]UBFC conditional A4 recordings:  12%|█▏        | 4/33 [05:38<40:51, 84.52s/it]UBFC conditional A4 recordings:  15%|█▌        | 5/33 [06:51<37:33, 80.50s/it]UBFC conditional A4 recordings:  18%|█▊        | 6/33 [08:08<35:39, 79.26s/it]UBFC conditional A4 recordings:  21%|██        | 7/33 [09:29<34:35, 79.81s/it]UBFC conditional A4 recordings:  24%|██▍       | 8/33 [11:03<35:06, 84.27s/it]UBFC conditional A4 recordings:  27%|██▋       | 9/33 [12:24<33:21, 83.42s/it]UBFC conditional A4 recordings:  30%|███       | 10/33 [13:46<31:44, 82.80s/it]UBFC conditional A4 recordings:  33%|███▎      | 11/33 [14:56<28:57, 79.00s/it]UBFC conditional A4 recordings:  36%|███▋      | 12/33 [16:10<27:03, 77.32s/it]UBFC conditional A4 recordings:  39%|███▉      | 13/33 [17:26<25:38, 76.92s/it]UBFC conditional A4 recordings:  42%|████▏     | 14/33 [18:57<25:42, 81.20s/it]UBFC conditional A4 recordings:  45%|████▌     | 15/33 [19:45<21:20, 71.15s/it]UBFC conditional A4 recordings:  48%|████▊     | 16/33 [20:59<20:23, 71.99s/it]UBFC conditional A4 recordings:  52%|█████▏    | 17/33 [21:46<17:15, 64.74s/it]UBFC conditional A4 recordings:  55%|█████▍    | 18/33 [22:57<16:38, 66.59s/it]UBFC conditional A4 recordings:  58%|█████▊    | 19/33 [24:15<16:18, 69.90s/it]UBFC conditional A4 recordings:  61%|██████    | 20/33 [25:27<15:15, 70.40s/it]UBFC conditional A4 recordings:  64%|██████▎   | 21/33 [27:22<16:48, 84.02s/it]UBFC conditional A4 recordings:  67%|██████▋   | 22/33 [28:48<15:29, 84.50s/it]UBFC conditional A4 recordings:  70%|██████▉   | 23/33 [30:14<14:09, 84.99s/it]UBFC conditional A4 recordings:  73%|███████▎  | 24/33 [31:27<12:12, 81.44s/it]UBFC conditional A4 recordings:  76%|███████▌  | 25/33 [32:42<10:36, 79.54s/it]UBFC conditional A4 recordings:  79%|███████▉  | 26/33 [34:05<09:22, 80.42s/it]UBFC conditional A4 recordings:  82%|████████▏ | 27/33 [35:22<07:56, 79.34s/it]UBFC conditional A4 recordings:  85%|████████▍ | 28/33 [36:35<06:27, 77.53s/it]UBFC conditional A4 recordings:  88%|████████▊ | 29/33 [37:27<04:39, 69.88s/it]UBFC conditional A4 recordings:  91%|█████████ | 30/33 [38:34<03:26, 68.93s/it]UBFC conditional A4 recordings:  94%|█████████▍| 31/33 [40:02<02:29, 74.65s/it]UBFC conditional A4 recordings:  97%|█████████▋| 32/33 [41:19<01:15, 75.53s/it]UBFC conditional A4 recordings: 100%|██████████| 33/33 [42:49<00:00, 79.92s/it]UBFC conditional A4 recordings: 100%|██████████| 33/33 [42:49<00:00, 77.88s/it]
+========================================================================================
+UBFC CONDITIONAL FACE-BOX A4 GENERATION COMPLETED
+========================================================================================
+Generated          : 1512
+Reused/validated   : 0
+Original clips     : 378
+Augmented clips    : 1512
+Transform counts   : {'jpeg': 378, 'blur': 378, 'gamma': 378, 'contrast': 378}
+Face-audit parity  : PASSED (33 regenerated recordings)
+Metadata           : /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Offline_Augmentation_A4_ConditionalFaceBox/UBFC/UBFC_ConditionalFaceBox_A4_offline_augmentation_metadata.csv
+Summary            : /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Offline_Augmentation_A4_ConditionalFaceBox/UBFC/UBFC_ConditionalFaceBox_A4_offline_augmentation_summary.json
+Shape/finite/labels: PASSED

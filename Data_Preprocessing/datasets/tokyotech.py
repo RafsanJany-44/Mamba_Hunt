@@ -10,7 +10,13 @@ from pathlib import Path
 import numpy as np
 
 try:
-    from ..common import Recording, crop_resize_frame_sequence, temporal_resample, video_frame_iterator
+    from ..common import (
+        Recording,
+        FaceBoxStats,
+        crop_resize_frame_sequence_with_stats,
+        temporal_resample,
+        video_frame_iterator,
+    )
     from ..settings import (
         TARGET_FPS,
         TOKYOTECH_ACCEPT_AUDIT_RECOMMENDATIONS,
@@ -18,7 +24,13 @@ try:
     )
     from .shared import load_small_video, subject_split, video_probe
 except ImportError:
-    from common import Recording, crop_resize_frame_sequence, temporal_resample, video_frame_iterator
+    from common import (
+        Recording,
+        FaceBoxStats,
+        crop_resize_frame_sequence_with_stats,
+        temporal_resample,
+        video_frame_iterator,
+    )
     from settings import TARGET_FPS, TOKYOTECH_ACCEPT_AUDIT_RECOMMENDATIONS, TOKYOTECH_SYNC_REPORT
     from datasets.shared import load_small_video, subject_split, video_probe
 
@@ -117,7 +129,9 @@ class TokyoTechAdapter:
     split = staticmethod(subject_split)
 
     @staticmethod
-    def read_aligned(recording: Recording) -> tuple[np.ndarray, np.ndarray]:
+    def read_aligned(
+        recording: Recording,
+    ) -> tuple[np.ndarray, np.ndarray, FaceBoxStats]:
         subject = f"{int(recording.subject_id):02d}"
         method = _accepted_methods()[subject]
         label = aligned_subject_ppg(Path(recording.label_source), method)
@@ -127,10 +141,13 @@ class TokyoTechAdapter:
             for video in videos:
                 yield from video_frame_iterator(video)
 
-        frames = crop_resize_frame_sequence(all_frames())
+        frames, face_box_stats = crop_resize_frame_sequence_with_stats(all_frames())
         frame_times = np.arange(frames.shape[0], dtype=np.float64) / 30.0
         label_times = np.arange(label.size, dtype=np.float64) / 2048.0
-        return temporal_resample(frames, frame_times, label, label_times, TARGET_FPS)
+        aligned_frames, aligned_label = temporal_resample(
+            frames, frame_times, label, label_times, TARGET_FPS
+        )
+        return aligned_frames, aligned_label, face_box_stats
 
     def probe(self, recording: Recording) -> dict[str, object]:
         videos = sorted(Path(recording.frame_source).glob("*.avi"))

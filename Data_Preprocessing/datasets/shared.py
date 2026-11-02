@@ -8,9 +8,19 @@ import cv2
 import numpy as np
 
 try:
-    from ..common import Recording, crop_resize_frame_sequence, video_frame_iterator
+    from ..common import (
+        FaceBoxStats,
+        Recording,
+        crop_resize_frame_sequence_with_stats,
+        video_frame_iterator,
+    )
 except ImportError:
-    from common import Recording, crop_resize_frame_sequence, video_frame_iterator
+    from common import (
+        FaceBoxStats,
+        Recording,
+        crop_resize_frame_sequence_with_stats,
+        video_frame_iterator,
+    )
 
 
 def subject_split(
@@ -44,10 +54,13 @@ def video_probe(path: str | Path) -> dict[str, object]:
     return result
 
 
-def load_small_video(path: str | Path) -> tuple[np.ndarray, float]:
+def load_small_video(path: str | Path) -> tuple[np.ndarray, float, FaceBoxStats]:
     capture = cv2.VideoCapture(str(path))
     fps = float(capture.get(cv2.CAP_PROP_FPS))
     capture.release()
     if not np.isfinite(fps) or fps <= 0:
         raise RuntimeError(f"Invalid FPS metadata in {path}: {fps}")
-    return crop_resize_frame_sequence(video_frame_iterator(path)), fps
+    frames, face_box_stats = crop_resize_frame_sequence_with_stats(
+        video_frame_iterator(path)
+    )
+    return frames, fps, face_box_stats

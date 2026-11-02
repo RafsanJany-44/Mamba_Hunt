@@ -49,10 +49,12 @@ DATA_ROOT = Path(
 # read only by parity_check.py and is never changed by this package.
 REFERENCE_CACHE_ROOT = DATA_ROOT / "RhythmMamba_Preprocessed"
 
-# Independent outputs deliberately use new directories.  This prevents an
-# accidental overwrite of the verified cache while experiments are running.
-SMOKE_CACHE_ROOT = DATA_ROOT / "RhythmMamba_Preprocessed_Smoke_Independent"
-FULL_CACHE_ROOT = DATA_ROOT / "RhythmMamba_Preprocessed_Independent"
+# Conditional-face-box outputs deliberately use new directories.  The verified
+# fixed-box caches are never read, modified, or overwritten by this experiment.
+SMOKE_CACHE_ROOT = (
+    DATA_ROOT / "RhythmMamba_Preprocessed_ConditionalFaceBox_Smoke"
+)
+FULL_CACHE_ROOT = DATA_ROOT / "RhythmMamba_Preprocessed_ConditionalFaceBox"
 
 
 
@@ -61,9 +63,9 @@ FULL_CACHE_ROOT = DATA_ROOT / "RhythmMamba_Preprocessed_Independent"
 # Run control
 # -----------------------------------------------------------------------------
 
-# Start with "smoke".  After validate_raw_data.py and parity_check.py pass,
-# change this to "full" and rerun preprocess_all.py.
-RUN_MODE = "full"  # allowed values: "smoke", "full"
+# Start with "smoke". After the six smoke caches and face-box summaries pass
+# validate_cache.py, change only this value to "full" and rerun.
+RUN_MODE = "full"
 
 # Process one new dataset at a time while validating the integration.  PURE
 # and UBFC remain registered, but do not need to be regenerated.
@@ -122,6 +124,39 @@ class TransformSettings:
     use_median_face_box: bool = False
     width: int = 128
     height: int = 128
+    # Locked conditional-reset experiment.  Detection still uses the same
+    # OpenCV Haar cascade, largest-width selection and 1.5x expansion.
+    conditional_face_box_reset: bool = True
+    conditional_min_face_coverage: float = 0.80
+    conditional_confirmation_frames: int = 3
+    # A newly activated reset remains provisional. If the previous trusted
+    # box clearly contains the detected face while the new box does not for
+    # this many consecutive frames, restore the previous box.
+    conditional_rollback_confirmation_frames: int = 2
+    # Confirm a provisional box only after it consistently contains the face.
+    conditional_provisional_confirmation_frames: int = 3
+    conditional_min_face_width_ratio: float = 0.60
+    conditional_max_face_width_ratio: float = 1.60
+    # Trusted startup initialization. The unchanged Haar detector is evaluated
+    # over the first 60 frames. Only frames with exactly one detection are
+    # eligible. Candidates narrower than 15% of the frame are rejected, and
+    # the longest plausible stable track is selected. Median width is used
+    # only to break equal-length ties.
+    conditional_initialization_window_frames: int = 60
+    conditional_initialization_stable_frames: int = 3
+    conditional_initialization_min_iou: float = 0.50
+    conditional_initialization_min_width_ratio: float = 0.67
+    conditional_initialization_max_width_ratio: float = 1.50
+    conditional_initialization_min_frame_width_ratio: float = 0.15
+    # Stable recovery from the true full-frame fallback. This uses the same
+    # Haar detector and official largest-width candidate even when Haar
+    # returns multiple boxes. A crop is activated only after five consecutive
+    # geometrically consistent candidates; otherwise full-frame is retained.
+    conditional_fallback_recovery_confirmation_frames: int = 5
+    conditional_fallback_recovery_min_frame_width_ratio: float = 0.20
+    conditional_fallback_recovery_min_iou: float = 0.50
+    conditional_fallback_recovery_min_width_ratio: float = 0.67
+    conditional_fallback_recovery_max_width_ratio: float = 1.50
 
 
 TRANSFORM = TransformSettings()

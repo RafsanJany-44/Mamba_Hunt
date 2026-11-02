@@ -1,0 +1,9 @@
+PURE: source recordings/clips=47/596 | A4 variants=2384 | PASSED
+UBFC: source recordings/clips=33/378 | A4 variants=1512 | PASSED
+========================================================================================
+CONDITIONAL FACE-BOX A4 GENERATION VERIFICATION: PASSED
+========================================================================================
+Source root : /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Preprocessed_ConditionalFaceBox
+Output root : /home/rafsan/Documents/Data/Mamba_Hunt_Data/RhythmMamba_Offline_Augmentation_A4_ConditionalFaceBox
+Old A4 cache: UNCHANGED
+Validation  : clean conditional-face-box 0.8–1.0 split

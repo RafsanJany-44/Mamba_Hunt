@@ -9,11 +9,16 @@ import cv2
 import numpy as np
 
 try:
-    from ..common import Recording, crop_resize_frame_sequence, temporal_resample
+    from ..common import (
+        Recording,
+        FaceBoxStats,
+        crop_resize_frame_sequence_with_stats,
+        temporal_resample,
+    )
     from ..settings import TARGET_FPS
     from .shared import subject_split
 except ImportError:
-    from common import Recording, crop_resize_frame_sequence, temporal_resample
+    from common import FaceBoxStats, Recording, crop_resize_frame_sequence_with_stats, temporal_resample
     from settings import TARGET_FPS
     from datasets.shared import subject_split
 
@@ -61,7 +66,9 @@ class BhAdapter:
             raise FileNotFoundError(f"No BH-rPPG PNG frames in {recording.frame_source}")
         return paths
 
-    def read_aligned(self, recording: Recording) -> tuple[np.ndarray, np.ndarray]:
+    def read_aligned(
+        self, recording: Recording
+    ) -> tuple[np.ndarray, np.ndarray, FaceBoxStats]:
         paths = self._paths(recording)
 
         def rgb_frames():
@@ -71,13 +78,16 @@ class BhAdapter:
                     raise RuntimeError(f"OpenCV could not read {path}")
                 yield cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
 
-        frames = crop_resize_frame_sequence(rgb_frames())
+        frames, face_box_stats = crop_resize_frame_sequence_with_stats(rgb_frames())
         recording_root = Path(recording.frame_source).parent
         frame_times = np.loadtxt(recording_root / "timestamps.csv", dtype=np.float64) / 1000.0
         label = np.genfromtxt(recording.label_source, delimiter=",", names=True)["Wave"]
         duration = frame_times[-1] + float(np.median(np.diff(frame_times)))
         label_times = np.linspace(0.0, duration, label.size, endpoint=False)
-        return temporal_resample(frames, frame_times, label, label_times, TARGET_FPS)
+        aligned_frames, aligned_label = temporal_resample(
+            frames, frame_times, label, label_times, TARGET_FPS
+        )
+        return aligned_frames, aligned_label, face_box_stats
 
     def probe(self, recording: Recording) -> dict[str, object]:
         paths = self._paths(recording)

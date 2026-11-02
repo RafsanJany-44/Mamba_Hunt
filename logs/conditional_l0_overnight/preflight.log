@@ -1,0 +1,17 @@
+/home/rafsan/miniconda3/envs/mamba_hunting/lib/python3.11/site-packages/torch/cuda/__init__.py:611: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+PURE evaluation PURE clips 154
+PURE evaluation UBFC clips 483
+PURE evaluation BH clips 1149
+PURE evaluation UBFC_PHYS clips 1980
+PURE evaluation COHFACE clips 1775
+PURE evaluation TOKYOTECH clips 297
+PURE PREFLIGHT PASSED (596, 154)
+UBFC evaluation PURE clips 750
+UBFC evaluation UBFC clips 105
+UBFC evaluation BH clips 1149
+UBFC evaluation UBFC_PHYS clips 1980
+UBFC evaluation COHFACE clips 1775
+UBFC evaluation TOKYOTECH clips 297
+UBFC PREFLIGHT PASSED (378, 105)
+ALL PREFLIGHT CHECKS PASSED

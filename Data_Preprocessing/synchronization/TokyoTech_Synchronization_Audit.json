@@ -1,0 +1,67 @@
+{
+  "subjects": [
+    {
+      "subject": "01",
+      "contact_ppg_duration_seconds": 180.0,
+      "recommended_method": "first_180_seconds",
+      "diagnostic_best_method": "first_180_seconds",
+      "decision_rule": "Use the protocol-defined first 180 seconds; discard extra PPG tail without time warping."
+    },
+    {
+      "subject": "02",
+      "contact_ppg_duration_seconds": 180.0,
+      "recommended_method": "first_180_seconds",
+      "diagnostic_best_method": "first_180_seconds",
+      "decision_rule": "Use the protocol-defined first 180 seconds; discard extra PPG tail without time warping."
+    },
+    {
+      "subject": "03",
+      "contact_ppg_duration_seconds": 180.0,
+      "recommended_method": "first_180_seconds",
+      "diagnostic_best_method": "first_180_seconds",
+      "decision_rule": "Use the protocol-defined first 180 seconds; discard extra PPG tail without time warping."
+    },
+    {
+      "subject": "04",
+      "contact_ppg_duration_seconds": 180.0,
+      "recommended_method": "first_180_seconds",
+      "diagnostic_best_method": "first_180_seconds",
+      "decision_rule": "Use the protocol-defined first 180 seconds; discard extra PPG tail without time warping."
+    },
+    {
+      "subject": "05",
+      "contact_ppg_duration_seconds": 185.8125,
+      "recommended_method": "first_180_seconds",
+      "diagnostic_best_method": "first_180_seconds",
+      "decision_rule": "Use the protocol-defined first 180 seconds; discard extra PPG tail without time warping."
+    },
+    {
+      "subject": "06",
+      "contact_ppg_duration_seconds": 186.375,
+      "recommended_method": "first_180_seconds",
+      "diagnostic_best_method": "rescale_full_duration",
+      "decision_rule": "Use the protocol-defined first 180 seconds; discard extra PPG tail without time warping."
+    },
+    {
+      "subject": "07",
+      "contact_ppg_duration_seconds": 187.8125,
+      "recommended_method": "first_180_seconds",
+      "diagnostic_best_method": "rescale_full_duration",
+      "decision_rule": "Use the protocol-defined first 180 seconds; discard extra PPG tail without time warping."
+    },
+    {
+      "subject": "08",
+      "contact_ppg_duration_seconds": 182.625,
+      "recommended_method": "first_180_seconds",
+      "diagnostic_best_method": "first_180_seconds",
+      "decision_rule": "Use the protocol-defined first 180 seconds; discard extra PPG tail without time warping."
+    },
+    {
+      "subject": "09",
+      "contact_ppg_duration_seconds": 186.5,
+      "recommended_method": "first_180_seconds",
+      "diagnostic_best_method": "first_180_seconds",
+      "decision_rule": "Use the protocol-defined first 180 seconds; discard extra PPG tail without time warping."
+    }
+  ]
+}
