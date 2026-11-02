@@ -1,0 +1,7 @@
+
+####################################################################################
+PURE_A4_L0_SEED101/Eval_On_PURE — Official RhythmMamba Evaluation
+####################################################################################
+PURE_A4_L0_SEED101/Eval_On_PURE/official_mamba:   0%|                        | 0/12 [00:00<?, ?it/s]/media/data/rPPG/Code/GitHub/Mamba_Hunt/model.py:136: UserWarning: Casting complex values to real discards the imaginary part (Triggered internally at ../aten/src/ATen/native/Copy.cpp:299.)
+  x = x.to(torch.float32)
+PURE_A4_L0_SEED101/Eval_On_PURE/official_mamba:   8%|█▎              | 1/12 [00:04<00:48,  4.40s/it]PURE_A4_L0_SEED101/Eval_On_PURE/official_mamba:  17%|██▋             | 2/12 [00:08<00:39,  3.99s/it]PURE_A4_L0_SEED101/Eval_On_PURE/official_mamba:  25%|████            | 3/12 [00:12<00:36,  4.06s/it]
