@@ -16,3 +16,28 @@ prism {'name': 'prism', 'display_name': 'PRISM Evaluation Protocol', 'mode': 'wi
 PREFLIGHT PASSED: 2 selected checkpoints; 6 clean datasets; 36 planned evaluations
 PURE: GPU 0; PID 655100; LOG /media/data/rPPG/Code/GitHub/Mamba_Hunt/logs/conditional_l0_selected_full/PURE_20261102_143134.log
 UBFC: GPU 1; PID 655101; LOG /media/data/rPPG/Code/GitHub/Mamba_Hunt/logs/conditional_l0_selected_full/UBFC_20261102_143134.log
+ALL PROTOCOLS PASSED: 36/36
+==============================================================================
+MAE ANALYSIS GENERATED
+==============================================================================
+Version     : 13
+Checkpoints : 20
+Datasets    : 6
+Runs        : 3
+Setups      : 516
+CSV output  : /media/data/rPPG/Code/GitHub/Project_rPPG_Result/Result_Lab_Mamba_Results/results/mae_analysis/MAE_ALL_SETUPS_v13.csv
+HTML output : /media/data/rPPG/Code/GitHub/Project_rPPG_Result/Result_Lab_Mamba_Results/results/mae_analysis/MAE_ANALYSIS_v13.html
+==============================================================================
+==============================================================================
+HARMONIC-ERROR ANALYSIS
+==============================================================================
+Script      : 2026-09-10-added-one-third-subharmonic
+Version     : 13
+Checkpoints : 20
+Datasets    : 6
+Runs        : 2
+Setups      : 396
+CSV output  : /media/data/rPPG/Code/GitHub/Project_rPPG_Result/Result_Lab_Mamba_Results/results/error_analysis/HARMONIC_ERROR_COUNTS_ALL_SETUPS_v13.csv
+HTML report : /media/data/rPPG/Code/GitHub/Project_rPPG_Result/Result_Lab_Mamba_Results/results/error_analysis/HARMONIC_ERROR_ANALYSIS_v13.html
+==============================================================================
+DONE: 36 evaluations verified; original presentation scripts executed unchanged.
